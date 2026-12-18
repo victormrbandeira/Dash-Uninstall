@@ -1,15 +1,16 @@
 Desinstalar pelo Dash (dash-uninstall@victor)
 
+<img width="564" height="488" alt="Captura de tela de 2026-12-18 18-37-45" src="https://github.com/user-attachments/assets/105dbc54-095d-4694-9ec5-452ded0d9142" />
+
 Extensão para o GNOME Shell 51.x que adiciona "Desinstalar aplicativo" ao menu de botão direito dos ícones do dash (nativo e Dash to Dock).
 
-Instalação
-bash
-gnome-extensions install --force "dash-uninstall@victor.shell-extension.zip"
+Instalação:
+
+bash: gnome-extensions install --force "dash-uninstall@victor.shell-extension.zip"
 
 Na primeira vez no Wayland, saia da sessão e entre de novo para o GNOME detectar a extensão. Depois:
 
-bash
-gnome-extensions enable dash-uninstall@victor
+bash: gnome-extensions enable dash-uninstall@victor
 
 Para ver erros: journalctl -f -o cat /usr/bin/gnome-shell | grep dash-uninstall
 
